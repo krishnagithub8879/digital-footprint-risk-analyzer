@@ -1,0 +1,2 @@
+# This folder stores trained model artifacts (risk_model.pkl, scaler.pkl)
+# Run: python ml/training/train_model.py to generate them
